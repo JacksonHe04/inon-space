@@ -132,7 +132,7 @@ export const contentEn = {
       id: 'sand-ai',
       kind: 'work',
       org: 'Sand.ai',
-      branch: 'VidMuse',
+      branch: 'MAGI-2 & VidMuse',
       role: 'Product',
       period: '2026.07 – present',
       location: 'Beijing',
