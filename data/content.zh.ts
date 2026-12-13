@@ -138,7 +138,7 @@ export const contentZh = {
       period: '2026.07 – 现在',
       location: '北京',
       description:
-        'VidMuse AppHub 0-1 Infra 建设，无限画布 Agent Harness 迭代优化，自研模型后训练数据管道支持',
+        '设计 MAGI-2 后训练数据实验，重构 VidMuse 的 MV 创作流程，设计 App Hub 创作场景并优化自由画布上的 Agent',
       logo: '/logos/orgs/sand-ai.svg',
     },
     {

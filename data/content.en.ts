@@ -137,7 +137,7 @@ export const contentEn = {
       period: '2026.07 – present',
       location: 'Beijing',
       description:
-        'Built the VidMuse AppHub infrastructure from zero to one, iterated on the infinite-canvas Agent Harness, and supported the post-training data pipeline for in-house models',
+        'Designed post-training data experiments for MAGI-2. Redesigned the music video workflow in VidMuse, developed new use cases for App Hub, and improved the agent on the freeform canvas',
       logo: '/logos/orgs/sand-ai.svg',
     },
     {
