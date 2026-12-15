@@ -445,7 +445,6 @@ export const contentEn = {
   ],
 
   world: {
-    // The subdomain needs the slug — its root is a different entry point (the empty slug)
-    href: 'https://world.inon.space/JacksonHe04?mode=world',
+    href: 'https://weg.inon.space',
   },
 } satisfies Content;

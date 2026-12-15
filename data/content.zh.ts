@@ -430,7 +430,6 @@ export const contentZh = {
   ],
 
   world: {
-    // 二级域名后面要带 slug —— 根路径走的是另一个入口（空的 slug），指向明确的路由更稳
-    href: 'https://world.inon.space/JacksonHe04?mode=world',
+    href: 'https://weg.inon.space',
   },
 } satisfies Content;

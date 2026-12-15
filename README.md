@@ -35,7 +35,7 @@
 
 ## WORLD
 
-离站外链，指向 [world.inon.space](https://world.inon.space)，新标签页打开。
+离站外链，指向 [weg.inon.space](https://weg.inon.space)，新标签页打开。
 
 ## 一些刻意的取舍
 

@@ -24,7 +24,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 | HOME | `/` |
 | LIFE | `/life` |
 | GALLERY | `/gallery/[category]/[tab]` |
-| WORLD | 离站外链 `world.inon.space`，新标签页打开 |
+| WORLD | 离站外链 `weg.inon.space`，新标签页打开 |
 
 GALLERY 没有总览层。`/gallery` 与 `/gallery/[category]` 都只做 redirect，落到第一个分栏——同一批条目只允许存在一个 URL。
 
