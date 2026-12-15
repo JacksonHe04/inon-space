@@ -108,8 +108,8 @@ export async function insertVisitorMeta(input: VisitorMetaInput): Promise<void> 
   if (error) throw error;
 }
 
-/** 站内跳转不算入口，这两个域名下的 referrer 一律忽略 */
-const OWN_HOSTS = new Set(['inon.space', 'www.inon.space']);
+/** 站内跳转不算入口，这几个域名下的 referrer 一律忽略 */
+const OWN_HOSTS = new Set(['me.inon.space', 'inon.space', 'www.inon.space']);
 
 /**
  * 这次会话是从哪儿进来的：取该会话最早那条访问记录的 referrer。

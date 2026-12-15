@@ -88,7 +88,7 @@ export const FOOTER = {
  * 用于 canonical、Open Graph 的绝对 URL 与结构化数据 —— 这几处都要求绝对地址，
  * 写死在这里比到处拼 request header 靠谱：部署域名会变，而公开地址不会。
  */
-export const SITE_URL = 'https://inon.space';
+export const SITE_URL = 'https://me.inon.space';
 
 /**
  * 站点归属的 profile。

@@ -15,7 +15,7 @@
 
 | 项目 | GitHub | 本地目录 | Vercel 项目 | 对外域名 |
 |---|---|---|---|---|
-| iNon | `JacksonHe04/inon-space` | `Codes/inon-space` | `inon-space` | `inon.space` + `www` |
+| iNon | `JacksonHe04/inon-space` | `Codes/inon-space` | `inon-space` | `me.inon.space`（主域 `inon.space` + `www` 备案暂撤） |
 | World Engineering | `JacksonHe04/world-engineering` | `Codes/world-engineering` | `world-engineering` | `world.inon.space` |
 | OKF Anything | `JacksonHe04/okf-anything` | `Codes/okf-anything` | `okf-anything` | `okf.inon.space` |
 | SAYLESS | `JacksonHe04/sayless` | `Codes/sayless` | `sayless` | `sayless.inon.space` + `resume` |

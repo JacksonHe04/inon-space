@@ -73,7 +73,7 @@ export async function generateMetadata(): Promise<Metadata> {
     alternates: { canonical: '/' },
     openGraph: {
       type: 'profile',
-      siteName: `${identity.name} · inon.space`,
+      siteName: `${identity.name} · me.inon.space`,
       title,
       description: identity.tagline,
       url: SITE_URL,
